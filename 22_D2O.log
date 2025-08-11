@@ -1,0 +1,1750 @@
+ Entering Gaussian System, Link 0=g09
+ Input=22_D2O.com
+ Output=22_D2O.log
+ Initial command:
+ /home/scr/programs/g09/l1.exe "/home/scr/guest/Gau-634.inp" -scrdir="/home/scr/guest/"
+ Entering Link 1 = /home/scr/programs/g09/l1.exe PID=       635.
+  
+ Copyright (c) 1988,1990,1992,1993,1995,1998,2003,2009,2013,
+            Gaussian, Inc.  All Rights Reserved.
+  
+ This is part of the Gaussian(R) 09 program.  It is based on
+ the Gaussian(R) 03 system (copyright 2003, Gaussian, Inc.),
+ the Gaussian(R) 98 system (copyright 1998, Gaussian, Inc.),
+ the Gaussian(R) 94 system (copyright 1995, Gaussian, Inc.),
+ the Gaussian 92(TM) system (copyright 1992, Gaussian, Inc.),
+ the Gaussian 90(TM) system (copyright 1990, Gaussian, Inc.),
+ the Gaussian 88(TM) system (copyright 1988, Gaussian, Inc.),
+ the Gaussian 86(TM) system (copyright 1986, Carnegie Mellon
+ University), and the Gaussian 82(TM) system (copyright 1983,
+ Carnegie Mellon University). Gaussian is a federally registered
+ trademark of Gaussian, Inc.
+  
+ This software contains proprietary and confidential information,
+ including trade secrets, belonging to Gaussian, Inc.
+  
+ This software is provided under written license and may be
+ used, copied, transmitted, or stored only in accord with that
+ written license.
+  
+ The following legend is applicable only to US Government
+ contracts under FAR:
+  
+                    RESTRICTED RIGHTS LEGEND
+  
+ Use, reproduction and disclosure by the US Government is
+ subject to restrictions as set forth in subparagraphs (a)
+ and (c) of the Commercial Computer Software - Restricted
+ Rights clause in FAR 52.227-19.
+  
+ Gaussian, Inc.
+ 340 Quinnipiac St., Bldg. 40, Wallingford CT 06492
+  
+  
+ ---------------------------------------------------------------
+ Warning -- This program may not be used in any manner that
+ competes with the business of Gaussian, Inc. or will provide
+ assistance to any competitor of Gaussian, Inc.  The licensee
+ of this program is prohibited from giving any competitor of
+ Gaussian, Inc. access to this program.  By using this program,
+ the user acknowledges that Gaussian, Inc. is engaged in the
+ business of creating and licensing software in the field of
+ computational chemistry and represents and warrants to the
+ licensee that it is not a competitor of Gaussian, Inc. and that
+ it will not use this program in any manner prohibited above.
+ ---------------------------------------------------------------
+  
+
+ Cite this work as:
+ Gaussian 09, Revision D.01,
+ M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria, 
+ M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone, B. Mennucci, 
+ G. A. Petersson, H. Nakatsuji, M. Caricato, X. Li, H. P. Hratchian, 
+ A. F. Izmaylov, J. Bloino, G. Zheng, J. L. Sonnenberg, M. Hada, 
+ M. Ehara, K. Toyota, R. Fukuda, J. Hasegawa, M. Ishida, T. Nakajima, 
+ Y. Honda, O. Kitao, H. Nakai, T. Vreven, J. A. Montgomery, Jr., 
+ J. E. Peralta, F. Ogliaro, M. Bearpark, J. J. Heyd, E. Brothers, 
+ K. N. Kudin, V. N. Staroverov, T. Keith, R. Kobayashi, J. Normand, 
+ K. Raghavachari, A. Rendell, J. C. Burant, S. S. Iyengar, J. Tomasi, 
+ M. Cossi, N. Rega, J. M. Millam, M. Klene, J. E. Knox, J. B. Cross, 
+ V. Bakken, C. Adamo, J. Jaramillo, R. Gomperts, R. E. Stratmann, 
+ O. Yazyev, A. J. Austin, R. Cammi, C. Pomelli, J. W. Ochterski, 
+ R. L. Martin, K. Morokuma, V. G. Zakrzewski, G. A. Voth, 
+ P. Salvador, J. J. Dannenberg, S. Dapprich, A. D. Daniels, 
+ O. Farkas, J. B. Foresman, J. V. Ortiz, J. Cioslowski, 
+ and D. J. Fox, Gaussian, Inc., Wallingford CT, 2013.
+ 
+ ******************************************
+ Gaussian 09:  EM64L-G09RevD.01 24-Apr-2013
+                25-Feb-2022 
+ ******************************************
+ %mem=100gb
+ %nproc=32
+ Will use up to   32 processors via shared memory.
+ -----------------------------------------------------------------
+ #b3lyp/gen pseudo=read opt=(loose,cartesian) scrf=(solvent=water)
+ -----------------------------------------------------------------
+ 1/7=-1,10=7,14=-1,18=10,26=3,38=1/1,3;
+ 2/12=2,17=6,18=5,29=2,40=1/2;
+ 3/5=7,11=2,16=1,17=8,25=1,30=1,70=2201,71=1,72=1,74=-5/1,2,3;
+ 4//1;
+ 5/5=2,38=5,53=1/2;
+ 6/7=2,8=2,9=2,10=2,28=1/1;
+ 7/7=1,29=1/1,2,3,16;
+ 1/7=-1,10=7,14=-1,18=10,26=3/3(2);
+ 2/29=1/2;
+ 99/12=1/99;
+ 2/29=1/2;
+ 3/5=7,6=1,11=2,16=1,17=8,25=1,30=1,70=2205,71=1,72=1,74=-5,82=7/1,2,3;
+ 4/5=5,16=3,69=1/1;
+ 5/5=2,38=5,53=1/2;
+ 7/7=1/1,2,3,16;
+ 1/7=-1,14=-1,18=10,26=3/3(-5);
+ 2/29=1/2;
+ 6/7=2,8=2,9=2,10=2,19=2,28=1/1;
+ 99/9=1,12=1/99;
+ ------------
+ Estrutura 22
+ ------------
+ Symbolic Z-matrix:
+ Charge = -2 Multiplicity = 1
+ Pt                   -0.31955   0.33835   0. 
+ Br                   -0.31955   0.33835  -2.43 
+ Cl                   -2.59955   0.33835   0. 
+ Cl                   -0.31955   2.61835   0. 
+ Br                   -0.31955  -2.09165   0. 
+ Cl                    1.96045   0.33835   0. 
+ Br                   -0.31955   0.33835   2.43 
+ 
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Initialization pass.
+ No Z-matrix variables, so optimization will use Cartesian coordinates.
+ Trust Radius=3.00D-01 FncErr=1.00D-07 GrdErr=1.00D-06
+ Number of steps in this run=     31 maximum allowed number of steps=    100.
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+ ---------------------------------------------------------------------------------------------------
+                            Z-MATRIX (ANGSTROMS AND DEGREES)
+   CD    Cent   Atom    N1       Length/X        N2       Alpha/Y        N3        Beta/Z          J
+ ---------------------------------------------------------------------------------------------------
+      1      1  Pt       0  -0.319549          0.338346          0.000000
+      2      2  Br       0  -0.319549          0.338346         -2.430000
+      3      3  Cl       0  -2.599549          0.338346          0.000000
+      4      4  Cl       0  -0.319549          2.618346          0.000000
+      5      5  Br       0  -0.319549         -2.091654          0.000000
+      6      6  Cl       0   1.960451          0.338346          0.000000
+      7      7  Br       0  -0.319549          0.338346          2.430000
+ ---------------------------------------------------------------------------------------------------
+                         Z-Matrix orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0       -0.319549    0.338346    0.000000
+      2         35           0       -0.319549    0.338346   -2.430000
+      3         17           0       -2.599549    0.338346    0.000000
+      4         17           0       -0.319549    2.618346    0.000000
+      5         35           0       -0.319549   -2.091654    0.000000
+      6         17           0        1.960451    0.338346    0.000000
+      7         35           0       -0.319549    0.338346    2.430000
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  Pt   0.000000
+     2  Br   2.430000   0.000000
+     3  Cl   2.280000   3.332161   0.000000
+     4  Cl   2.280000   3.332161   3.224407   0.000000
+     5  Br   2.430000   3.436539   3.332161   4.710000   0.000000
+     6  Cl   2.280000   3.332161   4.560000   3.224407   3.332161
+     7  Br   2.430000   4.860000   3.332161   3.332161   3.436539
+                    6          7
+     6  Cl   0.000000
+     7  Br   3.332161   0.000000
+ Stoichiometry    Br3Cl3Pt(2-)
+ Framework group  C2V[C2(BrPtCl),SGV(Br2),SGV'(Cl2)]
+ Deg. of freedom     6
+ Full point group                 C2V     NOp   4
+ Largest Abelian subgroup         C2V     NOp   4
+ Largest concise Abelian subgroup C2V     NOp   4
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0        0.000000    0.000000    0.197821
+      2         35           0        0.000000    2.430000    0.197821
+      3         17           0       -2.280000    0.000000    0.197821
+      4         17           0        0.000000    0.000000    2.477821
+      5         35           0        0.000000    0.000000   -2.232179
+      6         17           0        2.280000    0.000000    0.197821
+      7         35           0        0.000000   -2.430000    0.197821
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):      0.5115391      0.3900812      0.3247095
+ General basis read from cards:  (5D, 7F)
+ ======================================================================================================
+                                       Pseudopotential Parameters
+ ======================================================================================================
+  Center     Atomic      Valence      Angular      Power
+  Number     Number     Electrons     Momentum     of R      Exponent        Coefficient   SO-Coeffient
+ ======================================================================================================
+    1         78           18
+                                      G and up 
+                                                     1      728.9394056       -0.16192680    0.00000000
+                                                     2      320.6567800    -1320.28738520    0.00000000
+                                                     2       52.8680174     -298.31781350    0.00000000
+                                                     2       12.0280128      -87.58370650    0.00000000
+                                                     2        3.5238913       -8.14932740    0.00000000
+                                      S - G
+                                                     0      409.4437358        2.73342180    0.00000000
+                                                     1      274.5419231       59.70243290    0.00000000
+                                                     2      127.5658570      891.45895500    0.00000000
+                                                     2       32.9036631      368.44676560    0.00000000
+                                                     2        5.0593880      238.02630900    0.00000000
+                                                     2        4.1506556     -107.05564540    0.00000000
+                                      P - G
+                                                     0      466.1728892        1.88785680    0.00000000
+                                                     1      120.7888259       76.01386290    0.00000000
+                                                     2       36.4118791      343.55111160    0.00000000
+                                                     2        5.6985408      119.49117860    0.00000000
+                                      D - G
+                                                     0      249.5650763        2.93436780    0.00000000
+                                                     1      126.6678585       59.33065710    0.00000000
+                                                     2       63.1430586      452.44451940    0.00000000
+                                                     2       17.9059470      210.47694790    0.00000000
+                                                     2        4.2239373       58.62541120    0.00000000
+                                      F - G
+                                                     0      121.8158799        3.95342530    0.00000000
+                                                     1       60.8757030       53.85551820    0.00000000
+                                                     2       31.4767147      247.43051330    0.00000000
+                                                     2        9.8811751      127.81879760    0.00000000
+                                                     2        2.7319874       15.37720460    0.00000000
+    2         35
+                                   No pseudopotential on this center.
+    3         17
+                                   No pseudopotential on this center.
+    4         17
+                                   No pseudopotential on this center.
+    5         35
+                                   No pseudopotential on this center.
+    6         17
+                                   No pseudopotential on this center.
+    7         35
+                                   No pseudopotential on this center.
+ ======================================================================================================
+ There are    89 symmetry adapted cartesian basis functions of A1  symmetry.
+ There are    23 symmetry adapted cartesian basis functions of A2  symmetry.
+ There are    46 symmetry adapted cartesian basis functions of B1  symmetry.
+ There are    52 symmetry adapted cartesian basis functions of B2  symmetry.
+ There are    77 symmetry adapted basis functions of A1  symmetry.
+ There are    23 symmetry adapted basis functions of A2  symmetry.
+ There are    44 symmetry adapted basis functions of B1  symmetry.
+ There are    48 symmetry adapted basis functions of B2  symmetry.
+   192 basis functions,   399 primitive gaussians,   210 cartesian basis functions
+    88 alpha electrons       88 beta electrons
+       nuclear repulsion energy      2086.4704291162 Hartrees.
+ NAtoms=    7 NActive=    7 NUniq=    5 SFac= 1.96D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    131072 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned on.
+ ------------------------------------------------------------------------------
+ Polarizable Continuum Model (PCM)
+ =================================
+ Model                : PCM (using non-symmetric T matrix).
+ Atomic radii         : UFF (Universal Force Field).
+ Polarization charges : Total charges.
+ Charge compensation  : None.
+ Solution method      : On-the-fly selection.
+ Cavity type          : Scaled VdW (van der Waals Surface) (Alpha=1.100).
+ Cavity algorithm     : GePol (No added spheres)
+                        Default sphere list used, NSphG=    7.
+                        Lebedev-Laikov grids with approx.  5.0 points / Ang**2.
+                        Smoothing algorithm: Karplus/York (Gamma=1.0000).
+                        Polarization charges: spherical gaussians, with
+                                              point-specific exponents (IZeta= 3).
+                        Self-potential: point-specific (ISelfS= 7).
+                        Self-field    : sphere-specific E.n sum rule (ISelfD= 2).
+ 1st derivatives      : Analytical E(r).r(x)/FMM algorithm (CHGder, D1EAlg=3).
+                        Cavity 1st derivative terms included.
+ Solvent              : Water, Eps=  78.355300 Eps(inf)=   1.777849
+ ------------------------------------------------------------------------------
+ Spheres list:
+ ISph  on   Nord     Re0    Alpha      Xe            Ye            Ze
+    1  Pt      1    1.3770  1.100      0.000000      0.000000      0.197821
+    2  Br      2    2.0945  1.100      0.000000      2.430000      0.197821
+    3  Cl      3    1.9735  1.100     -2.280000      0.000000      0.197821
+    4  Cl      4    1.9735  1.100      0.000000      0.000000      2.477821
+    5  Br      5    2.0945  1.100      0.000000      0.000000     -2.232179
+    6  Cl      6    1.9735  1.100      2.280000      0.000000      0.197821
+    7  Br      7    2.0945  1.100      0.000000     -2.430000      0.197821
+ ------------------------------------------------------------------------------
+ One-electron integrals computed using PRISM.
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2545 LenP2D=    7819.
+ LDataN:  DoStor=T MaxTD1= 7 Len=  274
+ NBasis=   192 RedAO= T EigKep=  5.91D-03  NBF=    77    23    44    48
+ NBsUse=   192 1.00D-06 EigRej= -1.00D+00 NBFU=    77    23    44    48
+ Defaulting to unpruned grid for atomic number  78.
+ ExpMin= 2.90D-02 ExpMax= 1.13D+05 ExpMxC= 1.70D+04 IAcc=3 IRadAn=         5 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       5 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         5 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Petite list used in FoFCou.
+ Initial guess orbital symmetries:
+       Occupied  (A1) (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1)
+                 (B2) (B1) (B2) (A1) (A1) (B1) (A2) (B2) (A1) (B1)
+                 (A1) (A1) (B2) (A1) (B1) (A1) (A1) (B2) (A2) (A1)
+                 (B1) (B2) (B1) (A1) (B2) (A1) (B2) (B1) (A1) (B2)
+                 (B1) (A2) (A1) (A1) (B2) (A1) (B2) (B1) (B2) (A1)
+                 (A2) (B1) (A1) (A2) (A1) (B2) (B1) (A2) (B2) (A1)
+                 (B1) (A1) (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1)
+                 (A2) (B2) (B1) (A1) (B1) (A1) (B2) (A1) (B1) (B1)
+                 (B2) (A2) (B2) (A1) (B1) (B2) (A2) (B1)
+       Virtual   (A1) (A1) (B2) (A1) (B1) (A1) (A1) (B2) (B1) (A1)
+                 (B2) (A2) (B1) (A1) (A1) (B2) (A1) (B2) (A2) (B1)
+                 (A2) (A1) (B2) (A1) (A1) (B1) (B2) (B2) (A1) (A2)
+                 (B1) (B1) (A1) (A1) (A2) (B1) (B2) (A1) (A1) (B1)
+                 (B2) (A1) (B1) (A1) (B2) (A2) (A2) (B1) (B2) (A1)
+                 (B1) (A1) (B2) (B1) (A2) (A1) (A1) (B2) (B1) (B2)
+                 (A1) (A1) (A2) (A1) (B2) (B1) (B1) (A1) (A1) (A2)
+                 (B1) (A1) (B2) (B2) (B2) (A1) (A2) (B1) (B1) (A1)
+                 (B1) (B2) (A1) (A1) (A1) (A2) (B2) (A2) (B1) (A1)
+                 (B1) (A1) (B2) (A1) (A2) (B2) (B1) (B2) (A1) (A1)
+                 (B1) (A1) (B2) (A1)
+ The electronic state of the initial guess is 1-A1.
+ Keep R1 ints in memory in symmetry-blocked form, NReq=215398729.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Inv3:  Mode=1 IEnd=     5964300.
+ Iteration    1 A*A^-1 deviation from unit magnitude is 6.55D-15 for    467.
+ Iteration    1 A*A^-1 deviation from orthogonality  is 2.83D-15 for    518    324.
+ Iteration    1 A^-1*A deviation from unit magnitude is 6.22D-15 for   1159.
+ Iteration    1 A^-1*A deviation from orthogonality  is 2.52D-15 for    518    324.
+ EnCoef did   100 forward-backward iterations
+ Error on total polarization charges =  0.01983
+ SCF Done:  E(RB3LYP) =  -9221.48932908     A.U. after   13 cycles
+            NFock= 13  Conv=0.85D-08     -V/T= 2.0102
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Orbital symmetries:
+       Occupied  (B2) (A1) (A1) (A1) (B1) (A1) (B2) (A1) (A1) (B2)
+                 (A1) (A1) (B1) (A1) (B2) (A2) (B1) (B2) (A1) (B1)
+                 (A1) (B2) (A1) (A1) (A1) (B1) (A1) (B2) (B1) (B2)
+                 (A2) (A1) (B1) (B2) (A1) (A1) (B1) (A2) (A1) (B2)
+                 (B1) (B2) (A1) (B2) (A1) (A1) (A2) (B2) (B1) (A1)
+                 (B1) (B2) (B1) (A2) (A1) (B2) (A2) (A1) (B1) (A1)
+                 (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1) (A1)
+                 (B1) (A2) (B2) (B1) (A1) (B2) (B2) (A1) (B1) (B1)
+                 (B2) (A1) (A2) (B2) (B1) (B1) (A2) (B2)
+       Virtual   (A1) (A1) (B2) (A1) (B1) (A1) (A1) (B2) (B1) (A1)
+                 (B2) (A2) (B1) (A1) (A1) (A1) (B2) (A1) (B2) (A1)
+                 (B1) (B2) (A2) (A1) (A2) (B2) (B1) (A1) (B2) (A2)
+                 (B1) (A1) (B1) (A1) (B1) (A1) (A2) (B1) (B2) (A1)
+                 (A1) (B2) (B1) (A1) (B2) (A2) (B1) (A2) (B2) (A1)
+                 (B1) (A1) (B2) (B1) (A2) (A1) (A1) (B2) (B1) (A1)
+                 (B2) (A1) (A2) (A1) (B2) (B1) (B1) (A1) (A1) (A2)
+                 (B1) (A1) (B2) (B2) (B1) (A2) (B2) (A1) (B1) (A1)
+                 (B1) (B2) (A1) (A1) (A1) (A2) (B2) (B1) (A2) (A1)
+                 (B1) (A1) (B2) (A1) (A2) (B2) (B1) (B2) (A1) (A1)
+                 (B1) (A1) (B2) (A1)
+ The electronic state is 1-A1.
+ Alpha  occ. eigenvalues -- -482.74095-482.74094-482.74046-101.44475-101.44440
+ Alpha  occ. eigenvalues -- -101.44440 -62.42253 -62.42252 -62.42201 -56.25435
+ Alpha  occ. eigenvalues --  -56.25434 -56.25382 -56.25154 -56.25154 -56.25154
+ Alpha  occ. eigenvalues --  -56.25154 -56.25104 -56.25103  -9.39789  -9.39748
+ Alpha  occ. eigenvalues --   -9.39747  -8.64019  -8.64018  -8.63965  -7.16577
+ Alpha  occ. eigenvalues --   -7.16535  -7.16533  -7.15760  -7.15759  -7.15721
+ Alpha  occ. eigenvalues --   -7.15721  -7.15720  -7.15720  -6.47185  -6.47184
+ Alpha  occ. eigenvalues --   -6.47127  -6.46163  -6.46163  -6.46163  -6.46163
+ Alpha  occ. eigenvalues --   -6.46113  -6.46112  -3.99134  -2.58644  -2.58641
+ Alpha  occ. eigenvalues --   -2.58586  -2.58353  -2.58353  -2.58353  -2.58353
+ Alpha  occ. eigenvalues --   -2.58298  -2.58298  -2.57550  -2.57550  -2.57550
+ Alpha  occ. eigenvalues --   -2.57550  -2.57501  -2.57500  -2.20615  -2.20509
+ Alpha  occ. eigenvalues --   -2.20405  -0.77569  -0.75177  -0.74849  -0.72526
+ Alpha  occ. eigenvalues --   -0.71507  -0.71469  -0.41133  -0.40348  -0.39475
+ Alpha  occ. eigenvalues --   -0.39155  -0.38784  -0.38402  -0.32375  -0.32137
+ Alpha  occ. eigenvalues --   -0.32070  -0.26520  -0.26364  -0.26139  -0.25313
+ Alpha  occ. eigenvalues --   -0.25143  -0.25079  -0.24085  -0.24062  -0.23980
+ Alpha  occ. eigenvalues --   -0.23486  -0.23133  -0.22664
+ Alpha virt. eigenvalues --   -0.07999  -0.06846   0.05545   0.05755   0.05965
+ Alpha virt. eigenvalues --    0.12729   0.19470   0.23685   0.24350   0.24407
+ Alpha virt. eigenvalues --    0.34957   0.35705   0.36712   0.42898   0.45395
+ Alpha virt. eigenvalues --    0.48196   0.50058   0.52947   0.55053   0.55424
+ Alpha virt. eigenvalues --    0.55974   0.56014   0.56361   0.57273   0.57760
+ Alpha virt. eigenvalues --    0.58905   0.59945   0.61373   0.61574   0.62739
+ Alpha virt. eigenvalues --    0.64725   0.66801   0.67373   0.68661   0.70443
+ Alpha virt. eigenvalues --    0.71722   0.71853   0.72523   0.73819   0.74909
+ Alpha virt. eigenvalues --    0.76199   0.78340   0.78772   0.80891   0.82058
+ Alpha virt. eigenvalues --    0.82681   0.83013   0.83071   0.85815   0.88057
+ Alpha virt. eigenvalues --    0.88996   0.92116   0.98521   0.99319   1.00392
+ Alpha virt. eigenvalues --    1.03262   1.05665   1.06610   1.09517   1.11145
+ Alpha virt. eigenvalues --    1.11988   1.12850   1.20736   1.20856   1.22612
+ Alpha virt. eigenvalues --    1.23927   1.35457   1.38391   1.43499   1.87178
+ Alpha virt. eigenvalues --    1.88952   1.89126   1.89294   1.98859   2.03134
+ Alpha virt. eigenvalues --    2.04020   2.04608   2.05283   2.08496   2.14078
+ Alpha virt. eigenvalues --    2.14835   2.16290   2.22868   2.27476   2.62310
+ Alpha virt. eigenvalues --    3.44685   3.45601   3.45990   3.46089   3.47993
+ Alpha virt. eigenvalues --    3.51548   3.52445   3.52974   3.58069   3.62298
+ Alpha virt. eigenvalues --    3.65745   3.70239   3.75829   3.80707   3.89737
+ Alpha virt. eigenvalues --   13.18261  13.19848  13.21205  37.68801
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  Pt  16.996227   0.166790   0.199822   0.182079   0.189948   0.199822
+     2  Br   0.166790  35.196112  -0.012433  -0.012481  -0.016953  -0.012433
+     3  Cl   0.199822  -0.012433  17.178814  -0.010993  -0.012064  -0.001320
+     4  Cl   0.182079  -0.012481  -0.010993  17.202198  -0.002155  -0.010993
+     5  Br   0.189948  -0.016953  -0.012064  -0.002155  35.164325  -0.012064
+     6  Cl   0.199822  -0.012433  -0.001320  -0.010993  -0.012064  17.178814
+     7  Br   0.166790  -0.003363  -0.012433  -0.012481  -0.016953  -0.012433
+               7
+     1  Pt   0.166790
+     2  Br  -0.003363
+     3  Cl  -0.012433
+     4  Cl  -0.012481
+     5  Br  -0.016953
+     6  Cl  -0.012433
+     7  Br  35.196112
+ Mulliken charges:
+               1
+     1  Pt  -0.101478
+     2  Br  -0.305238
+     3  Cl  -0.329392
+     4  Cl  -0.335176
+     5  Br  -0.294085
+     6  Cl  -0.329392
+     7  Br  -0.305238
+ Sum of Mulliken charges =  -2.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  Pt  -0.101478
+     2  Br  -0.305238
+     3  Cl  -0.329392
+     4  Cl  -0.335176
+     5  Br  -0.294085
+     6  Cl  -0.329392
+     7  Br  -0.305238
+ Electronic spatial extent (au):  <R**2>=           3440.5787
+ Charge=             -2.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0000    Y=              0.0000    Z=             -1.6011  Tot=              1.6011
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=           -142.9199   YY=           -144.5865   ZZ=           -143.9767
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              0.9078   YY=             -0.7588   ZZ=             -0.1490
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=              0.0000  YYY=              0.0000  ZZZ=            -33.4119  XYY=              0.0000
+  XXY=              0.0000  XXZ=            -11.1060  XZZ=              0.0000  YZZ=              0.0000
+  YYZ=            -11.5148  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=          -1059.3222 YYYY=          -1596.2240 ZZZZ=          -1319.8513 XXXY=              0.0000
+ XXXZ=              0.0000 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=              0.0000
+ ZZZY=              0.0000 XXYY=           -429.8714 XXZZ=           -381.9050 YYZZ=           -475.3913
+ XXYZ=              0.0000 YYXZ=              0.0000 ZZXY=              0.0000
+ N-N= 2.086470429116D+03 E-N=-2.621686959898D+04  KE= 9.128192118960D+03
+ Symmetry A1   KE= 4.851177382911D+03
+ Symmetry A2   KE= 4.689176279888D+02
+ Symmetry B1   KE= 1.177958914678D+03
+ Symmetry B2   KE= 2.630138193382D+03
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2545 LenP2D=    7819.
+ LDataN:  DoStor=T MaxTD1= 8 Len=  415
+ D1PCM: PCM CHGder 1st derivatives, ID1Alg=3 FixD1E=F DoIter=F DoCFld=F I1PDM=0.
+ Calling FoFJK, ICntrl=      2127 FMM=F ISym2X=1 I1Cent= 0 IOpClX= 0 NMat=1 NMatS=1 NMatT=0.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ ***** Axes restored to original set *****
+ -------------------------------------------------------------------
+ Center     Atomic                   Forces (Hartrees/Bohr)
+ Number     Number              X              Y              Z
+ -------------------------------------------------------------------
+      1       78           0.000000000   -0.009508829    0.000000000
+      2       35           0.000000000    0.000548271   -0.028808983
+      3       17          -0.034684620    0.000430999    0.000000000
+      4       17           0.000000000    0.035523064    0.000000000
+      5       35           0.000000000   -0.027972775    0.000000000
+      6       17           0.034684620    0.000430999    0.000000000
+      7       35           0.000000000    0.000548271    0.028808983
+ -------------------------------------------------------------------
+ Cartesian Forces:  Max     0.035523064 RMS     0.017184871
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Search for a local minimum.
+ Step number   1 out of a maximum of   31
+ All quantities printed in internal units (Hartrees-Bohrs-Radians)
+ Second derivative matrix not updated -- first step.
+ ITU=  0
+     Eigenvalues ---    0.04736   0.04773   0.04912   0.04930   0.05213
+     Eigenvalues ---    0.05231   0.09163   0.09369   0.09432   0.19509
+     Eigenvalues ---    0.20493   0.22001   0.74619   0.78084   0.81197
+ RFO step:  Lambda=-2.59734405D-02 EMin= 4.73645023D-02
+ ClnCor:  largest displacement from symmetrization is 4.33D-13 for atom     6.
+ Linear search not attempted -- first point.
+ Maximum step size (   0.300) exceeded in Quadratic search.
+    -- Step size scaled by   0.902
+ ClnCor:  largest displacement from symmetrization is 1.11D-16 for atom     2.
+ TrRot=  0.000000 -0.006051  0.000000  0.000000  0.000000  0.000000
+ Variable       Old X    -DE/DX   Delta X   Delta X   Delta X     New X
+                                 (Linear)    (Quad)   (Total)
+    X1       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y1        0.63938  -0.00951   0.00000  -0.00126  -0.00731   0.63207
+    Z1        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X2       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y2        0.63938   0.00055   0.00000   0.00850   0.00245   0.64183
+    Z2       -4.59203  -0.02881   0.00000  -0.11748  -0.11748  -4.70952
+    X3       -4.91244  -0.03468   0.00000  -0.12712  -0.12712  -5.03955
+    Y3        0.63938   0.00043   0.00000   0.00567  -0.00038   0.63900
+    Z3        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X4       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y4        4.94796   0.03552   0.00000   0.12960   0.12355   5.07151
+    Z4        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X5       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y5       -3.95265  -0.02797   0.00000  -0.11433  -0.12038  -4.07303
+    Z5        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X6        3.70472   0.03468   0.00000   0.12712   0.12712   3.83183
+    Y6        0.63938   0.00043   0.00000   0.00567  -0.00038   0.63900
+    Z6        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X7       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y7        0.63938   0.00055   0.00000   0.00850   0.00245   0.64183
+    Z7        4.59203   0.02881   0.00000   0.11748   0.11748   4.70952
+         Item               Value     Threshold  Converged?
+ Maximum Force            0.035523     0.002500     NO 
+ RMS     Force            0.017185     0.001667     NO 
+ Maximum Displacement     0.127117     0.010000     NO 
+ RMS     Displacement     0.065372     0.006667     NO 
+ Predicted change in Energy=-1.402954D-02
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0       -0.319549    0.334478    0.000000
+      2         35           0       -0.319549    0.339643   -2.492170
+      3         17           0       -2.666816    0.338145    0.000000
+      4         17           0       -0.319549    2.683725    0.000000
+      5         35           0       -0.319549   -2.155356    0.000000
+      6         17           0        2.027718    0.338145    0.000000
+      7         35           0       -0.319549    0.339643    2.492170
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  Pt   0.000000
+     2  Br   2.492175   0.000000
+     3  Cl   2.347270   3.423533   0.000000
+     4  Cl   2.349248   3.421350   3.318345   0.000000
+     5  Br   2.489834   3.526461   3.424501   4.839081   0.000000
+     6  Cl   2.347270   3.423533   4.694534   3.318345   3.424501
+     7  Br   2.492175   4.984340   3.423533   3.421350   3.526461
+                    6          7
+     6  Cl   0.000000
+     7  Br   3.423533   0.000000
+ Stoichiometry    Br3Cl3Pt(2-)
+ Framework group  C2V[C2(BrPtCl),SGV(Br2),SGV'(Cl2)]
+ Deg. of freedom     6
+ Full point group                 C2V     NOp   4
+ Largest Abelian subgroup         C2V     NOp   4
+ Largest concise Abelian subgroup C2V     NOp   4
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0        0.000000    0.000000    0.199661
+      2         35           0        0.000000    2.492170    0.204826
+      3         17           0       -2.347267    0.000000    0.203328
+      4         17           0        0.000000    0.000000    2.548909
+      5         35           0        0.000000    0.000000   -2.290172
+      6         17           0        2.347267    0.000000    0.203328
+      7         35           0        0.000000   -2.492170    0.204826
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):      0.4842386      0.3700668      0.3084149
+ Basis read from rwf:  (5D, 7F)
+ Pseudo-potential data read from rwf file.
+ There are    89 symmetry adapted cartesian basis functions of A1  symmetry.
+ There are    23 symmetry adapted cartesian basis functions of A2  symmetry.
+ There are    46 symmetry adapted cartesian basis functions of B1  symmetry.
+ There are    52 symmetry adapted cartesian basis functions of B2  symmetry.
+ There are    77 symmetry adapted basis functions of A1  symmetry.
+ There are    23 symmetry adapted basis functions of A2  symmetry.
+ There are    44 symmetry adapted basis functions of B1  symmetry.
+ There are    48 symmetry adapted basis functions of B2  symmetry.
+   192 basis functions,   399 primitive gaussians,   210 cartesian basis functions
+    88 alpha electrons       88 beta electrons
+       nuclear repulsion energy      2031.6768808552 Hartrees.
+ NAtoms=    7 NActive=    7 NUniq=    5 SFac= 1.96D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    131072 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned on.
+ ------------------------------------------------------------------------------
+ Polarizable Continuum Model (PCM)
+ =================================
+ Model                : PCM (using non-symmetric T matrix).
+ Atomic radii         : UFF (Universal Force Field).
+ Polarization charges : Total charges.
+ Charge compensation  : None.
+ Solution method      : On-the-fly selection.
+ Cavity type          : Scaled VdW (van der Waals Surface) (Alpha=1.100).
+ Cavity algorithm     : GePol (No added spheres)
+                        Default sphere list used, NSphG=    7.
+                        Lebedev-Laikov grids with approx.  5.0 points / Ang**2.
+                        Smoothing algorithm: Karplus/York (Gamma=1.0000).
+                        Polarization charges: spherical gaussians, with
+                                              point-specific exponents (IZeta= 3).
+                        Self-potential: point-specific (ISelfS= 7).
+                        Self-field    : sphere-specific E.n sum rule (ISelfD= 2).
+ 1st derivatives      : Analytical E(r).r(x)/FMM algorithm (CHGder, D1EAlg=3).
+                        Cavity 1st derivative terms included.
+ Solvent              : Water, Eps=  78.355300 Eps(inf)=   1.777849
+ ------------------------------------------------------------------------------
+ Spheres list:
+ ISph  on   Nord     Re0    Alpha      Xe            Ye            Ze
+    1  Pt      1    1.3770  1.100      0.000000      0.000000      0.199661
+    2  Br      2    2.0945  1.100      0.000000      2.492170      0.204826
+    3  Cl      3    1.9735  1.100     -2.347267      0.000000      0.203328
+    4  Cl      4    1.9735  1.100      0.000000      0.000000      2.548909
+    5  Br      5    2.0945  1.100      0.000000      0.000000     -2.290172
+    6  Cl      6    1.9735  1.100      2.347267      0.000000      0.203328
+    7  Br      7    2.0945  1.100      0.000000     -2.492170      0.204826
+ ------------------------------------------------------------------------------
+ One-electron integrals computed using PRISM.
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2532 LenP2D=    7725.
+ LDataN:  DoStor=T MaxTD1= 7 Len=  274
+ NBasis=   192 RedAO= T EigKep=  6.65D-03  NBF=    77    23    44    48
+ NBsUse=   192 1.00D-06 EigRej= -1.00D+00 NBFU=    77    23    44    48
+ Defaulting to unpruned grid for atomic number  78.
+ Initial guess from the checkpoint file:  "/home/scr/guest/Gau-635.chk"
+ B after Tr=     0.000000    0.000000    0.000000
+         Rot=    1.000000    0.000000    0.000000    0.000000 Ang=   0.00 deg.
+ Initial guess orbital symmetries:
+       Occupied  (B2) (A1) (A1) (A1) (B1) (A1) (B2) (A1) (A1) (B2)
+                 (A1) (A1) (B1) (A1) (B2) (A2) (B1) (B2) (A1) (B1)
+                 (A1) (B2) (A1) (A1) (A1) (B1) (A1) (B2) (B1) (B2)
+                 (A2) (A1) (B1) (B2) (A1) (A1) (B1) (A2) (A1) (B2)
+                 (B1) (B2) (A1) (B2) (A1) (A1) (A2) (B2) (B1) (A1)
+                 (B1) (B2) (B1) (A2) (A1) (B2) (A2) (A1) (B1) (A1)
+                 (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1) (A1)
+                 (B1) (A2) (B2) (B1) (A1) (B2) (B2) (A1) (B1) (B1)
+                 (B2) (A1) (A2) (B2) (B1) (B1) (A2) (B2)
+       Virtual   (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A2) (A2) (A2) (A2) (A2) (A2) (A2) (A2) (A2)
+                 (A2) (A2) (A2) (A2) (A2) (B1) (B1) (B1) (B1) (B1)
+                 (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1)
+                 (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B2)
+                 (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2)
+                 (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2)
+                 (B2) (B2) (B2) (B2)
+ ExpMin= 2.90D-02 ExpMax= 1.13D+05 ExpMxC= 1.70D+04 IAcc=3 IRadAn=         5 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       5 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         5 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Petite list used in FoFCou.
+ Keep R1 ints in memory in symmetry-blocked form, NReq=215398729.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Inv3:  Mode=1 IEnd=     6134700.
+ Iteration    1 A*A^-1 deviation from unit magnitude is 6.22D-15 for   1317.
+ Iteration    1 A*A^-1 deviation from orthogonality  is 2.83D-15 for   1183    484.
+ Iteration    1 A^-1*A deviation from unit magnitude is 7.11D-15 for     41.
+ Iteration    1 A^-1*A deviation from orthogonality  is 2.41D-15 for   1218    413.
+ Error on total polarization charges =  0.01902
+ SCF Done:  E(RB3LYP) =  -9221.50456579     A.U. after   10 cycles
+            NFock= 10  Conv=0.97D-08     -V/T= 2.0103
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2532 LenP2D=    7725.
+ LDataN:  DoStor=T MaxTD1= 8 Len=  415
+ D1PCM: PCM CHGder 1st derivatives, ID1Alg=3 FixD1E=F DoIter=F DoCFld=F I1PDM=0.
+ Calling FoFJK, ICntrl=      2127 FMM=F ISym2X=1 I1Cent= 0 IOpClX= 0 NMat=1 NMatS=1 NMatT=0.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ ***** Axes restored to original set *****
+ -------------------------------------------------------------------
+ Center     Atomic                   Forces (Hartrees/Bohr)
+ Number     Number              X              Y              Z
+ -------------------------------------------------------------------
+      1       78           0.000000000   -0.003603383    0.000000000
+      2       35           0.000000000    0.000311403   -0.010146923
+      3       17          -0.010904872    0.000014894    0.000000000
+      4       17           0.000000000    0.011983538    0.000000000
+      5       35           0.000000000   -0.009032750    0.000000000
+      6       17           0.010904872    0.000014894    0.000000000
+      7       35           0.000000000    0.000311403    0.010146923
+ -------------------------------------------------------------------
+ Cartesian Forces:  Max     0.011983538 RMS     0.005699319
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Search for a local minimum.
+ Step number   2 out of a maximum of   31
+ All quantities printed in internal units (Hartrees-Bohrs-Radians)
+ Update second derivatives using D2CorN and points    1    2
+ DE= -1.52D-02 DEPred=-1.40D-02 R= 1.09D+00
+ TightC=F SS=  1.41D+00  RLast= 3.00D-01 DXNew= 5.0454D-01 8.9872D-01
+ Trust test= 1.09D+00 RLast= 3.00D-01 DXMaxT set to 5.05D-01
+ ITU=  1  0
+     Eigenvalues ---    0.04737   0.04773   0.04915   0.04929   0.05214
+     Eigenvalues ---    0.05232   0.09163   0.09369   0.09432   0.17002
+     Eigenvalues ---    0.20047   0.21544   0.74619   0.78037   0.81198
+ RFO step:  Lambda=-2.82949485D-05 EMin= 4.73747148D-02
+ ClnCor:  largest displacement from symmetrization is 2.15D-12 for atom     7.
+ Quartic linear search produced a step of  0.62257.
+ ClnCor:  largest displacement from symmetrization is 3.55D-15 for atom     6.
+ TrRot=  0.000000  0.000485  0.000000  0.000000  0.000000  0.000000
+ Variable       Old X    -DE/DX   Delta X   Delta X   Delta X     New X
+                                 (Linear)    (Quad)   (Total)
+    X1       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y1        0.63207  -0.00360  -0.00455  -0.00057  -0.00464   0.62743
+    Z1        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X2       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y2        0.64183   0.00031   0.00153   0.00404   0.00605   0.64788
+    Z2       -4.70952  -0.01015  -0.07314  -0.00594  -0.07909  -4.78861
+    X3       -5.03955  -0.01090  -0.07914   0.00479  -0.07435  -5.11391
+    Y3        0.63900   0.00001  -0.00024  -0.00526  -0.00501   0.63399
+    Z3        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X4       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y4        5.07151   0.01198   0.07692  -0.00013   0.07727   5.14877
+    Z4        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X5       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y5       -4.07303  -0.00903  -0.07494  -0.00024  -0.07471  -4.14774
+    Z5        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X6        3.83183   0.01090   0.07914  -0.00479   0.07435   3.90619
+    Y6        0.63900   0.00001  -0.00024  -0.00526  -0.00501   0.63399
+    Z6        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X7       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y7        0.64183   0.00031   0.00153   0.00404   0.00605   0.64788
+    Z7        4.70952   0.01015   0.07314   0.00594   0.07909   4.78861
+         Item               Value     Threshold  Converged?
+ Maximum Force            0.011984     0.002500     NO 
+ RMS     Force            0.005699     0.001667     NO 
+ Maximum Displacement     0.079087     0.010000     NO 
+ RMS     Displacement     0.040978     0.006667     NO 
+ Predicted change in Energy=-1.798116D-03
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0       -0.319549    0.332022    0.000000
+      2         35           0       -0.319549    0.342845   -2.534021
+      3         17           0       -2.706162    0.335491    0.000000
+      4         17           0       -0.319549    2.724614    0.000000
+      5         35           0       -0.319549   -2.194888    0.000000
+      6         17           0        2.067064    0.335491    0.000000
+      7         35           0       -0.319549    0.342845    2.534021
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  Pt   0.000000
+     2  Br   2.534044   0.000000
+     3  Cl   2.386616   3.480983   0.000000
+     4  Cl   2.392592   3.477655   3.376956   0.000000
+     5  Br   2.526911   3.586273   3.478325   4.919503   0.000000
+     6  Cl   2.386616   3.480983   4.773227   3.376956   3.478325
+     7  Br   2.534044   5.068042   3.480983   3.477655   3.586273
+                    6          7
+     6  Cl   0.000000
+     7  Br   3.480983   0.000000
+ Stoichiometry    Br3Cl3Pt(2-)
+ Framework group  C2V[C2(BrPtCl),SGV(Br2),SGV'(Cl2)]
+ Deg. of freedom     6
+ Full point group                 C2V     NOp   4
+ Largest Abelian subgroup         C2V     NOp   4
+ Largest concise Abelian subgroup C2V     NOp   4
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0        0.000000    0.000000    0.200394
+      2         35           0        0.000000    2.534021    0.211217
+      3         17           0       -2.386613    0.000000    0.203863
+      4         17           0        0.000000    0.000000    2.592986
+      5         35           0        0.000000    0.000000   -2.326517
+      6         17           0        2.386613    0.000000    0.203863
+      7         35           0        0.000000   -2.534021    0.211217
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):      0.4686641      0.3579500      0.2984245
+ Basis read from rwf:  (5D, 7F)
+ Pseudo-potential data read from rwf file.
+ There are    89 symmetry adapted cartesian basis functions of A1  symmetry.
+ There are    23 symmetry adapted cartesian basis functions of A2  symmetry.
+ There are    46 symmetry adapted cartesian basis functions of B1  symmetry.
+ There are    52 symmetry adapted cartesian basis functions of B2  symmetry.
+ There are    77 symmetry adapted basis functions of A1  symmetry.
+ There are    23 symmetry adapted basis functions of A2  symmetry.
+ There are    44 symmetry adapted basis functions of B1  symmetry.
+ There are    48 symmetry adapted basis functions of B2  symmetry.
+   192 basis functions,   399 primitive gaussians,   210 cartesian basis functions
+    88 alpha electrons       88 beta electrons
+       nuclear repulsion energy      1998.3915611541 Hartrees.
+ NAtoms=    7 NActive=    7 NUniq=    5 SFac= 1.96D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    131072 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned on.
+ ------------------------------------------------------------------------------
+ Polarizable Continuum Model (PCM)
+ =================================
+ Model                : PCM (using non-symmetric T matrix).
+ Atomic radii         : UFF (Universal Force Field).
+ Polarization charges : Total charges.
+ Charge compensation  : None.
+ Solution method      : On-the-fly selection.
+ Cavity type          : Scaled VdW (van der Waals Surface) (Alpha=1.100).
+ Cavity algorithm     : GePol (No added spheres)
+                        Default sphere list used, NSphG=    7.
+                        Lebedev-Laikov grids with approx.  5.0 points / Ang**2.
+                        Smoothing algorithm: Karplus/York (Gamma=1.0000).
+                        Polarization charges: spherical gaussians, with
+                                              point-specific exponents (IZeta= 3).
+                        Self-potential: point-specific (ISelfS= 7).
+                        Self-field    : sphere-specific E.n sum rule (ISelfD= 2).
+ 1st derivatives      : Analytical E(r).r(x)/FMM algorithm (CHGder, D1EAlg=3).
+                        Cavity 1st derivative terms included.
+ Solvent              : Water, Eps=  78.355300 Eps(inf)=   1.777849
+ ------------------------------------------------------------------------------
+ Spheres list:
+ ISph  on   Nord     Re0    Alpha      Xe            Ye            Ze
+    1  Pt      1    1.3770  1.100      0.000000      0.000000      0.200394
+    2  Br      2    2.0945  1.100      0.000000      2.534021      0.211217
+    3  Cl      3    1.9735  1.100     -2.386613      0.000000      0.203863
+    4  Cl      4    1.9735  1.100      0.000000      0.000000      2.592986
+    5  Br      5    2.0945  1.100      0.000000      0.000000     -2.326517
+    6  Cl      6    1.9735  1.100      2.386613      0.000000      0.203863
+    7  Br      7    2.0945  1.100      0.000000     -2.534021      0.211217
+ ------------------------------------------------------------------------------
+ One-electron integrals computed using PRISM.
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2512 LenP2D=    7663.
+ LDataN:  DoStor=T MaxTD1= 7 Len=  274
+ NBasis=   192 RedAO= T EigKep=  7.20D-03  NBF=    77    23    44    48
+ NBsUse=   192 1.00D-06 EigRej= -1.00D+00 NBFU=    77    23    44    48
+ Defaulting to unpruned grid for atomic number  78.
+ Initial guess from the checkpoint file:  "/home/scr/guest/Gau-635.chk"
+ B after Tr=     0.000000    0.000000    0.000000
+         Rot=    1.000000    0.000000    0.000000    0.000000 Ang=   0.00 deg.
+ Initial guess orbital symmetries:
+       Occupied  (A1) (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1)
+                 (B2) (A1) (B2) (B1) (A1) (B1) (A2) (B2) (A1) (B1)
+                 (A1) (A1) (B2) (A1) (B1) (A1) (A1) (B2) (A2) (A1)
+                 (B1) (B2) (B1) (A1) (B2) (A1) (B1) (B2) (B1) (A2)
+                 (A1) (B2) (A1) (A1) (B2) (A1) (B2) (B1) (B2) (A2)
+                 (A1) (B1) (A2) (A1) (B1) (A2) (A1) (B2) (B1) (A1)
+                 (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1) (A1)
+                 (B1) (A2) (B2) (B1) (A1) (B2) (B2) (A1) (B1) (B1)
+                 (B2) (A1) (A2) (B1) (B2) (B1) (A2) (B2)
+       Virtual   (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A2) (A2) (A2) (A2) (A2) (A2) (A2) (A2) (A2)
+                 (A2) (A2) (A2) (A2) (A2) (B1) (B1) (B1) (B1) (B1)
+                 (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1)
+                 (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B2)
+                 (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2)
+                 (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2)
+                 (B2) (B2) (B2) (B2)
+ ExpMin= 2.90D-02 ExpMax= 1.13D+05 ExpMxC= 1.70D+04 IAcc=3 IRadAn=         5 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       5 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         5 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Petite list used in FoFCou.
+ Keep R1 ints in memory in symmetry-blocked form, NReq=215398729.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Inv3:  Mode=1 IEnd=     6272748.
+ Iteration    1 A*A^-1 deviation from unit magnitude is 6.22D-15 for    246.
+ Iteration    1 A*A^-1 deviation from orthogonality  is 2.55D-15 for   1402   1117.
+ Iteration    1 A^-1*A deviation from unit magnitude is 6.00D-15 for    103.
+ Iteration    1 A^-1*A deviation from orthogonality  is 2.71D-15 for    652    415.
+ Error on total polarization charges =  0.01856
+ SCF Done:  E(RB3LYP) =  -9221.50721437     A.U. after   10 cycles
+            NFock= 10  Conv=0.16D-08     -V/T= 2.0103
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2512 LenP2D=    7663.
+ LDataN:  DoStor=T MaxTD1= 8 Len=  415
+ D1PCM: PCM CHGder 1st derivatives, ID1Alg=3 FixD1E=F DoIter=F DoCFld=F I1PDM=0.
+ Calling FoFJK, ICntrl=      2127 FMM=F ISym2X=1 I1Cent= 0 IOpClX= 0 NMat=1 NMatS=1 NMatT=0.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ ***** Axes restored to original set *****
+ -------------------------------------------------------------------
+ Center     Atomic                   Forces (Hartrees/Bohr)
+ Number     Number              X              Y              Z
+ -------------------------------------------------------------------
+      1       78           0.000000000   -0.000911870    0.000000000
+      2       35           0.000000000   -0.000093533   -0.001993327
+      3       17          -0.000889517    0.000484419    0.000000000
+      4       17           0.000000000    0.001740128    0.000000000
+      5       35           0.000000000   -0.001610030    0.000000000
+      6       17           0.000889517    0.000484419    0.000000000
+      7       35           0.000000000   -0.000093533    0.001993327
+ -------------------------------------------------------------------
+ Cartesian Forces:  Max     0.001993327 RMS     0.000885539
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Search for a local minimum.
+ Step number   3 out of a maximum of   31
+ All quantities printed in internal units (Hartrees-Bohrs-Radians)
+ Update second derivatives using D2CorN and points    1    2    3
+ DE= -2.65D-03 DEPred=-1.80D-03 R= 1.47D+00
+ TightC=F SS=  1.41D+00  RLast= 1.88D-01 DXNew= 8.4853D-01 5.6335D-01
+ Trust test= 1.47D+00 RLast= 1.88D-01 DXMaxT set to 5.63D-01
+ ITU=  1  1  0
+     Eigenvalues ---    0.04737   0.04773   0.04915   0.04943   0.05214
+     Eigenvalues ---    0.05233   0.09164   0.09369   0.09394   0.11618
+     Eigenvalues ---    0.20011   0.21514   0.74619   0.77990   0.81199
+ RFO step:  Lambda=-2.47060575D-05 EMin= 4.73703234D-02
+ ClnCor:  largest displacement from symmetrization is 7.21D-13 for atom     7.
+ Quartic linear search produced a step of  0.21408.
+ ClnCor:  largest displacement from symmetrization is 3.15D-15 for atom     6.
+ TrRot=  0.000000 -0.000722  0.000000  0.000000  0.000000  0.000000
+ Variable       Old X    -DE/DX   Delta X   Delta X   Delta X     New X
+                                 (Linear)    (Quad)   (Total)
+    X1       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y1        0.62743  -0.00091  -0.00099  -0.00102  -0.00274   0.62469
+    Z1        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X2       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y2        0.64788  -0.00009   0.00130  -0.00409  -0.00352   0.64437
+    Z2       -4.78861  -0.00199  -0.01693  -0.00366  -0.02059  -4.80920
+    X3       -5.11391  -0.00089  -0.01592   0.00371  -0.01221  -5.12612
+    Y3        0.63399   0.00048  -0.00107   0.00932   0.00752   0.64151
+    Z3        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X4       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y4        5.14877   0.00174   0.01654  -0.00100   0.01482   5.16360
+    Z4        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X5       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y5       -4.14774  -0.00161  -0.01599  -0.00338  -0.02010  -4.16783
+    Z5        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X6        3.90619   0.00089   0.01592  -0.00371   0.01221   3.91840
+    Y6        0.63399   0.00048  -0.00107   0.00932   0.00752   0.64151
+    Z6        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X7       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y7        0.64788  -0.00009   0.00130  -0.00409  -0.00352   0.64437
+    Z7        4.78861   0.00199   0.01693   0.00366   0.02059   4.80920
+         Item               Value     Threshold  Converged?
+ Maximum Force            0.001993     0.002500     YES
+ RMS     Force            0.000886     0.001667     YES
+ Maximum Displacement     0.020591     0.010000     NO 
+ RMS     Displacement     0.009550     0.006667     NO 
+ Predicted change in Energy=-6.502136D-05
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0       -0.319549    0.330574    0.000000
+      2         35           0       -0.319549    0.340985   -2.544917
+      3         17           0       -2.712624    0.339471    0.000000
+      4         17           0       -0.319549    2.732457    0.000000
+      5         35           0       -0.319549   -2.205523    0.000000
+      6         17           0        2.073526    0.339471    0.000000
+      7         35           0       -0.319549    0.340985    2.544917
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  Pt   0.000000
+     2  Br   2.544939   0.000000
+     3  Cl   2.393091   3.493338   0.000000
+     4  Cl   2.401883   3.492240   3.384256   0.000000
+     5  Br   2.536097   3.600182   3.493394   4.937980   0.000000
+     6  Cl   2.393091   3.493338   4.786150   3.384256   3.493394
+     7  Br   2.544939   5.089835   3.493338   3.492240   3.600182
+                    6          7
+     6  Cl   0.000000
+     7  Br   3.493338   0.000000
+ Stoichiometry    Br3Cl3Pt(2-)
+ Framework group  C2V[C2(BrPtCl),SGV(Br2),SGV'(Cl2)]
+ Deg. of freedom     6
+ Full point group                 C2V     NOp   4
+ Largest Abelian subgroup         C2V     NOp   4
+ Largest concise Abelian subgroup C2V     NOp   4
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0        0.000000    0.000000    0.200428
+      2         35           0        0.000000    2.544917    0.210839
+      3         17           0       -2.393075    0.000000    0.209325
+      4         17           0        0.000000    0.000000    2.602311
+      5         35           0        0.000000    0.000000   -2.335669
+      6         17           0        2.393075    0.000000    0.209325
+      7         35           0        0.000000   -2.544917    0.210839
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):      0.4654890      0.3552090      0.2959897
+ Basis read from rwf:  (5D, 7F)
+ Pseudo-potential data read from rwf file.
+ There are    89 symmetry adapted cartesian basis functions of A1  symmetry.
+ There are    23 symmetry adapted cartesian basis functions of A2  symmetry.
+ There are    46 symmetry adapted cartesian basis functions of B1  symmetry.
+ There are    52 symmetry adapted cartesian basis functions of B2  symmetry.
+ There are    77 symmetry adapted basis functions of A1  symmetry.
+ There are    23 symmetry adapted basis functions of A2  symmetry.
+ There are    44 symmetry adapted basis functions of B1  symmetry.
+ There are    48 symmetry adapted basis functions of B2  symmetry.
+   192 basis functions,   399 primitive gaussians,   210 cartesian basis functions
+    88 alpha electrons       88 beta electrons
+       nuclear repulsion energy      1990.8757075684 Hartrees.
+ NAtoms=    7 NActive=    7 NUniq=    5 SFac= 1.96D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    131072 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned on.
+ ------------------------------------------------------------------------------
+ Polarizable Continuum Model (PCM)
+ =================================
+ Model                : PCM (using non-symmetric T matrix).
+ Atomic radii         : UFF (Universal Force Field).
+ Polarization charges : Total charges.
+ Charge compensation  : None.
+ Solution method      : On-the-fly selection.
+ Cavity type          : Scaled VdW (van der Waals Surface) (Alpha=1.100).
+ Cavity algorithm     : GePol (No added spheres)
+                        Default sphere list used, NSphG=    7.
+                        Lebedev-Laikov grids with approx.  5.0 points / Ang**2.
+                        Smoothing algorithm: Karplus/York (Gamma=1.0000).
+                        Polarization charges: spherical gaussians, with
+                                              point-specific exponents (IZeta= 3).
+                        Self-potential: point-specific (ISelfS= 7).
+                        Self-field    : sphere-specific E.n sum rule (ISelfD= 2).
+ 1st derivatives      : Analytical E(r).r(x)/FMM algorithm (CHGder, D1EAlg=3).
+                        Cavity 1st derivative terms included.
+ Solvent              : Water, Eps=  78.355300 Eps(inf)=   1.777849
+ ------------------------------------------------------------------------------
+ Spheres list:
+ ISph  on   Nord     Re0    Alpha      Xe            Ye            Ze
+    1  Pt      1    1.3770  1.100      0.000000      0.000000      0.200428
+    2  Br      2    2.0945  1.100      0.000000      2.544917      0.210839
+    3  Cl      3    1.9735  1.100     -2.393075      0.000000      0.209325
+    4  Cl      4    1.9735  1.100      0.000000      0.000000      2.602311
+    5  Br      5    2.0945  1.100      0.000000      0.000000     -2.335669
+    6  Cl      6    1.9735  1.100      2.393075      0.000000      0.209325
+    7  Br      7    2.0945  1.100      0.000000     -2.544917      0.210839
+ ------------------------------------------------------------------------------
+ One-electron integrals computed using PRISM.
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2512 LenP2D=    7655.
+ LDataN:  DoStor=T MaxTD1= 7 Len=  274
+ NBasis=   192 RedAO= T EigKep=  7.33D-03  NBF=    77    23    44    48
+ NBsUse=   192 1.00D-06 EigRej= -1.00D+00 NBFU=    77    23    44    48
+ Defaulting to unpruned grid for atomic number  78.
+ Initial guess from the checkpoint file:  "/home/scr/guest/Gau-635.chk"
+ B after Tr=     0.000000    0.000000    0.000000
+         Rot=    1.000000    0.000000    0.000000    0.000000 Ang=   0.00 deg.
+ Initial guess orbital symmetries:
+       Occupied  (A1) (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1)
+                 (B2) (A1) (B2) (B1) (B1) (A1) (B2) (A2) (A1) (B1)
+                 (A1) (A1) (B2) (A1) (B1) (A1) (A1) (B2) (A2) (A1)
+                 (B1) (B2) (B1) (A1) (B2) (A1) (B2) (B1) (B1) (A2)
+                 (A1) (B2) (A1) (A1) (B2) (A1) (B2) (B1) (A2) (B2)
+                 (B1) (A1) (A2) (A1) (B1) (A2) (A1) (B2) (B1) (A1)
+                 (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1) (A1)
+                 (B1) (A2) (B2) (B1) (A1) (B2) (B2) (A1) (B1) (B1)
+                 (B2) (A1) (A2) (B1) (B2) (B1) (A2) (B2)
+       Virtual   (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1) (A1)
+                 (A1) (A2) (A2) (A2) (A2) (A2) (A2) (A2) (A2) (A2)
+                 (A2) (A2) (A2) (A2) (A2) (B1) (B1) (B1) (B1) (B1)
+                 (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1)
+                 (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B1) (B2)
+                 (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2)
+                 (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2) (B2)
+                 (B2) (B2) (B2) (B2)
+ ExpMin= 2.90D-02 ExpMax= 1.13D+05 ExpMxC= 1.70D+04 IAcc=3 IRadAn=         5 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       5 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         5 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Petite list used in FoFCou.
+ Keep R1 ints in memory in symmetry-blocked form, NReq=215398729.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Inv3:  Mode=1 IEnd=     6482700.
+ Iteration    1 A*A^-1 deviation from unit magnitude is 5.77D-15 for    227.
+ Iteration    1 A*A^-1 deviation from orthogonality  is 2.74D-15 for   1272    364.
+ Iteration    1 A^-1*A deviation from unit magnitude is 5.77D-15 for    194.
+ Iteration    1 A^-1*A deviation from orthogonality  is 2.64D-15 for   1248    412.
+ Error on total polarization charges =  0.01845
+ SCF Done:  E(RB3LYP) =  -9221.50728258     A.U. after    9 cycles
+            NFock=  9  Conv=0.21D-08     -V/T= 2.0103
+   4 Symmetry operations used in ECPInt.
+ ECPInt:  NShTT=    2775 NPrTT=   12750 LenC2=    2512 LenP2D=    7655.
+ LDataN:  DoStor=T MaxTD1= 8 Len=  415
+ D1PCM: PCM CHGder 1st derivatives, ID1Alg=3 FixD1E=F DoIter=F DoCFld=F I1PDM=0.
+ Calling FoFJK, ICntrl=      2127 FMM=F ISym2X=1 I1Cent= 0 IOpClX= 0 NMat=1 NMatS=1 NMatT=0.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ Defaulting to unpruned grid for atomic number  78.
+ ***** Axes restored to original set *****
+ -------------------------------------------------------------------
+ Center     Atomic                   Forces (Hartrees/Bohr)
+ Number     Number              X              Y              Z
+ -------------------------------------------------------------------
+      1       78           0.000000000   -0.000225337    0.000000000
+      2       35           0.000000000   -0.000047449    0.000169287
+      3       17           0.000611750    0.000063523    0.000000000
+      4       17           0.000000000   -0.000336847    0.000000000
+      5       35           0.000000000    0.000530037    0.000000000
+      6       17          -0.000611750    0.000063523    0.000000000
+      7       35           0.000000000   -0.000047449   -0.000169287
+ -------------------------------------------------------------------
+ Cartesian Forces:  Max     0.000611750 RMS     0.000245293
+
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+ Berny optimization.
+ Search for a local minimum.
+ Step number   4 out of a maximum of   31
+ All quantities printed in internal units (Hartrees-Bohrs-Radians)
+ Update second derivatives using D2CorN and points    1    2    3    4
+ DE= -6.82D-05 DEPred=-6.50D-05 R= 1.05D+00
+ TightC=F SS=  1.41D+00  RLast= 4.38D-02 DXNew= 9.4744D-01 1.3128D-01
+ Trust test= 1.05D+00 RLast= 4.38D-02 DXMaxT set to 5.63D-01
+ ITU=  1  1  1  0
+     Eigenvalues ---    0.04737   0.04773   0.04895   0.04914   0.05213
+     Eigenvalues ---    0.05232   0.09163   0.09369   0.09370   0.11469
+     Eigenvalues ---    0.20042   0.21543   0.74619   0.77957   0.81199
+ RFO step:  Lambda=-2.54838405D-06 EMin= 4.73701689D-02
+ ClnCor:  largest displacement from symmetrization is 4.55D-13 for atom     7.
+ Quartic linear search produced a step of -0.17204.
+ ClnCor:  largest displacement from symmetrization is 6.08D-16 for atom     6.
+ TrRot=  0.000000 -0.000159  0.000000  0.000000  0.000000  0.000000
+ Variable       Old X    -DE/DX   Delta X   Delta X   Delta X     New X
+                                 (Linear)    (Quad)   (Total)
+    X1       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y1        0.62469  -0.00023   0.00047  -0.00035  -0.00004   0.62466
+    Z1        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X2       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y2        0.64437  -0.00005   0.00060  -0.00155  -0.00111   0.64326
+    Z2       -4.80920   0.00017   0.00354  -0.00094   0.00260  -4.80659
+    X3       -5.12612   0.00061   0.00210   0.00170   0.00380  -5.12232
+    Y3        0.64151   0.00006  -0.00129   0.00219   0.00073   0.64224
+    Z3        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X4       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y4        5.16360  -0.00034  -0.00255  -0.00037  -0.00308   5.16052
+    Z4        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X5       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y5       -4.16783   0.00053   0.00346   0.00056   0.00386  -4.16398
+    Z5        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X6        3.91840  -0.00061  -0.00210  -0.00170  -0.00380   3.91460
+    Y6        0.64151   0.00006  -0.00129   0.00219   0.00073   0.64224
+    Z6        0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+    X7       -0.60386   0.00000   0.00000   0.00000   0.00000  -0.60386
+    Y7        0.64437  -0.00005   0.00060  -0.00155  -0.00111   0.64326
+    Z7        4.80920  -0.00017  -0.00354   0.00094  -0.00260   4.80659
+         Item               Value     Threshold  Converged?
+ Maximum Force            0.000612     0.002500     YES
+ RMS     Force            0.000245     0.001667     YES
+ Maximum Displacement     0.003859     0.010000     YES
+ RMS     Displacement     0.001829     0.006667     YES
+ Predicted change in Energy=-4.463401D-06
+ Optimization completed.
+    -- Stationary point found.
+ GradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGradGrad
+
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0       -0.319549    0.330574    0.000000
+      2         35           0       -0.319549    0.340985   -2.544917
+      3         17           0       -2.712624    0.339471    0.000000
+      4         17           0       -0.319549    2.732457    0.000000
+      5         35           0       -0.319549   -2.205523    0.000000
+      6         17           0        2.073526    0.339471    0.000000
+      7         35           0       -0.319549    0.340985    2.544917
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  Pt   0.000000
+     2  Br   2.544939   0.000000
+     3  Cl   2.393091   3.493338   0.000000
+     4  Cl   2.401883   3.492240   3.384256   0.000000
+     5  Br   2.536097   3.600182   3.493394   4.937980   0.000000
+     6  Cl   2.393091   3.493338   4.786150   3.384256   3.493394
+     7  Br   2.544939   5.089835   3.493338   3.492240   3.600182
+                    6          7
+     6  Cl   0.000000
+     7  Br   3.493338   0.000000
+ Stoichiometry    Br3Cl3Pt(2-)
+ Framework group  C2V[C2(BrPtCl),SGV(Br2),SGV'(Cl2)]
+ Deg. of freedom     6
+ Full point group                 C2V     NOp   4
+ Largest Abelian subgroup         C2V     NOp   4
+ Largest concise Abelian subgroup C2V     NOp   4
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1         78           0        0.000000    0.000000    0.200428
+      2         35           0        0.000000    2.544917    0.210839
+      3         17           0       -2.393075    0.000000    0.209325
+      4         17           0        0.000000    0.000000    2.602311
+      5         35           0        0.000000    0.000000   -2.335669
+      6         17           0        2.393075    0.000000    0.209325
+      7         35           0        0.000000   -2.544917    0.210839
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):      0.4654890      0.3552090      0.2959897
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Orbital symmetries:
+       Occupied  (A1) (B2) (A1) (A1) (B1) (A1) (A1) (B2) (A1) (A1)
+                 (B2) (A1) (B2) (B1) (B1) (A1) (B2) (A2) (A1) (B1)
+                 (A1) (A1) (B2) (A1) (B1) (A1) (A1) (B2) (A2) (A1)
+                 (B1) (B2) (B1) (A1) (B2) (A1) (B1) (B2) (B1) (A2)
+                 (A1) (B2) (A1) (A1) (B2) (A1) (B1) (B2) (A2) (B2)
+                 (B1) (A1) (A2) (A1) (B1) (A2) (A1) (B2) (B1) (A1)
+                 (B2) (A1) (B1) (A1) (A1) (A1) (B2) (A1) (A1) (A1)
+                 (B1) (A2) (B2) (B1) (A1) (B2) (B2) (A1) (B1) (B1)
+                 (B2) (A1) (A2) (B1) (B2) (B1) (A2) (B2)
+       Virtual   (A1) (A1) (B2) (A1) (B1) (A1) (B2) (A1) (B1) (A1)
+                 (B2) (A2) (B1) (A1) (A1) (A1) (B2) (A1) (B2) (A1)
+                 (B2) (B1) (A2) (A1) (A2) (B2) (B1) (A1) (B2) (A2)
+                 (B1) (A1) (B1) (A1) (B1) (A1) (A2) (B1) (B2) (A1)
+                 (A1) (B2) (B1) (A1) (B2) (B2) (B1) (A2) (A2) (A1)
+                 (B1) (A1) (B1) (B2) (A2) (A1) (A1) (B2) (B1) (A1)
+                 (B2) (A1) (A2) (B2) (B1) (A1) (B1) (A1) (A1) (A2)
+                 (B1) (A1) (B2) (B2) (A1) (B1) (B1) (A2) (B2) (B1)
+                 (A1) (B2) (A1) (A1) (A1) (A2) (B2) (B1) (A2) (A1)
+                 (B2) (B1) (A1) (A1) (A2) (B2) (B1) (B2) (A1) (A1)
+                 (B1) (A1) (B2) (A1)
+ The electronic state is 1-A1.
+ Alpha  occ. eigenvalues -- -482.74738-482.74665-482.74664-101.45060-101.45058
+ Alpha  occ. eigenvalues -- -101.44941 -62.42840 -62.42767 -62.42766 -56.26038
+ Alpha  occ. eigenvalues --  -56.25965 -56.25964 -56.25743 -56.25743 -56.25671
+ Alpha  occ. eigenvalues --  -56.25671 -56.25670 -56.25670  -9.40197  -9.40196
+ Alpha  occ. eigenvalues --   -9.40083  -8.64547  -8.64474  -8.64473  -7.17005
+ Alpha  occ. eigenvalues --   -7.17003  -7.16888  -7.16183  -7.16182  -7.16182
+ Alpha  occ. eigenvalues --   -7.16182  -7.16070  -7.16069  -6.47721  -6.47644
+ Alpha  occ. eigenvalues --   -6.47644  -6.46684  -6.46684  -6.46612  -6.46612
+ Alpha  occ. eigenvalues --   -6.46612  -6.46612  -3.99192  -2.59164  -2.59088
+ Alpha  occ. eigenvalues --   -2.59087  -2.58878  -2.58878  -2.58803  -2.58803
+ Alpha  occ. eigenvalues --   -2.58803  -2.58803  -2.58064  -2.58064  -2.57993
+ Alpha  occ. eigenvalues --   -2.57993  -2.57992  -2.57992  -2.20466  -2.20373
+ Alpha  occ. eigenvalues --   -2.20288  -0.76334  -0.74622  -0.74621  -0.72197
+ Alpha  occ. eigenvalues --   -0.71435  -0.71409  -0.39634  -0.38951  -0.38182
+ Alpha  occ. eigenvalues --   -0.37345  -0.37067  -0.36744  -0.31830  -0.31538
+ Alpha  occ. eigenvalues --   -0.31403  -0.26687  -0.26603  -0.26365  -0.25589
+ Alpha  occ. eigenvalues --   -0.25577  -0.25410  -0.24967  -0.24899  -0.24809
+ Alpha  occ. eigenvalues --   -0.24292  -0.23947  -0.23558
+ Alpha virt. eigenvalues --   -0.10944  -0.10109   0.05528   0.05722   0.05913
+ Alpha virt. eigenvalues --    0.07953   0.20938   0.21578   0.22102   0.22330
+ Alpha virt. eigenvalues --    0.33857   0.34595   0.35600   0.42179   0.46220
+ Alpha virt. eigenvalues --    0.47614   0.51652   0.52432   0.54621   0.54865
+ Alpha virt. eigenvalues --    0.55810   0.56117   0.56544   0.56917   0.57383
+ Alpha virt. eigenvalues --    0.58333   0.59146   0.60167   0.60942   0.61809
+ Alpha virt. eigenvalues --    0.63086   0.65569   0.67369   0.69287   0.69739
+ Alpha virt. eigenvalues --    0.70197   0.71786   0.73181   0.74026   0.74807
+ Alpha virt. eigenvalues --    0.77200   0.77276   0.79724   0.81163   0.82157
+ Alpha virt. eigenvalues --    0.82630   0.82884   0.82913   0.83025   0.85420
+ Alpha virt. eigenvalues --    0.86840   0.88022   0.95060   0.95345   0.96523
+ Alpha virt. eigenvalues --    0.97406   1.01836   1.02895   1.05466   1.06400
+ Alpha virt. eigenvalues --    1.07063   1.14620   1.15342   1.17086   1.18491
+ Alpha virt. eigenvalues --    1.21788   1.30432   1.37996   1.42704   1.87379
+ Alpha virt. eigenvalues --    1.88447   1.88548   1.88624   1.94510   1.98417
+ Alpha virt. eigenvalues --    2.00846   2.04455   2.05145   2.05738   2.13511
+ Alpha virt. eigenvalues --    2.13632   2.15863   2.19632   2.21150   2.53045
+ Alpha virt. eigenvalues --    3.44500   3.44990   3.45015   3.45208   3.46792
+ Alpha virt. eigenvalues --    3.48994   3.49405   3.50134   3.54003   3.58666
+ Alpha virt. eigenvalues --    3.61444   3.64493   3.69435   3.75693   3.83859
+ Alpha virt. eigenvalues --   13.16929  13.18083  13.19049  37.54401
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  Pt  16.884131   0.193020   0.222663   0.211207   0.207718   0.222663
+     2  Br   0.193020  35.143757  -0.007404  -0.007605  -0.009943  -0.007404
+     3  Cl   0.222663  -0.007404  17.126989  -0.006478  -0.007114  -0.000613
+     4  Cl   0.211207  -0.007605  -0.006478  17.144313  -0.001134  -0.006478
+     5  Br   0.207718  -0.009943  -0.007114  -0.001134  35.120559  -0.007114
+     6  Cl   0.222663  -0.007404  -0.000613  -0.006478  -0.007114  17.126989
+     7  Br   0.193020  -0.001898  -0.007404  -0.007605  -0.009943  -0.007404
+               7
+     1  Pt   0.193020
+     2  Br  -0.001898
+     3  Cl  -0.007404
+     4  Cl  -0.007605
+     5  Br  -0.009943
+     6  Cl  -0.007404
+     7  Br  35.143757
+ Mulliken charges:
+               1
+     1  Pt  -0.134423
+     2  Br  -0.302523
+     3  Cl  -0.320639
+     4  Cl  -0.326221
+     5  Br  -0.293030
+     6  Cl  -0.320639
+     7  Br  -0.302523
+ Sum of Mulliken charges =  -2.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  Pt  -0.134423
+     2  Br  -0.302523
+     3  Cl  -0.320639
+     4  Cl  -0.326221
+     5  Br  -0.293030
+     6  Cl  -0.320639
+     7  Br  -0.302523
+ Electronic spatial extent (au):  <R**2>=           3749.0823
+ Charge=             -2.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0000    Y=              0.0000    Z=             -1.9080  Tot=              1.9080
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=           -144.0022   YY=           -145.2296   ZZ=           -144.9297
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              0.7183   YY=             -0.5091   ZZ=             -0.2092
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=              0.0000  YYY=              0.0000  ZZZ=            -38.1382  XYY=              0.0000
+  XXY=              0.0000  XXZ=            -12.0655  XZZ=              0.0000  YZZ=              0.0000
+  YYZ=            -12.3471  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=          -1145.6648 YYYY=          -1723.9294 ZZZZ=          -1427.4273 XXXY=              0.0000
+ XXXZ=              0.0000 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=              0.0000
+ ZZZY=              0.0000 XXYY=           -464.8229 XXZZ=           -412.9182 YYZZ=           -514.0922
+ XXYZ=              0.0000 YYXZ=              0.0000 ZZXY=              0.0000
+ N-N= 1.990875707568D+03 E-N=-2.602417593012D+04  KE= 9.127537199400D+03
+ Symmetry A1   KE= 4.850868883512D+03
+ Symmetry A2   KE= 4.688748309954D+02
+ Symmetry B1   KE= 1.177809174220D+03
+ Symmetry B2   KE= 2.629984310673D+03
+ 1\1\GINC-NEQC30\FOpt\RB3LYP\Gen\Br3Cl3Pt1(2-)\GUEST\25-Feb-2022\0\\#b3
+ lyp/gen pseudo=read opt=(loose,cartesian) scrf=(solvent=water)\\Estrut
+ ura 22\\-2,1\Pt,-0.31954889,0.330574142,0.\Br,-0.31954889,0.340985176,
+ -2.5449172706\Cl,-2.7126237762,0.339471143,0.\Cl,-0.31954889,2.7324573
+ 463,0.\Br,-0.31954889,-2.2055231064,0.\Cl,2.0735259962,0.339471143,0.\
+ Br,-0.31954889,0.340985176,2.5449172706\\Version=EM64L-G09RevD.01\Stat
+ e=1-A1\HF=-9221.5072826\RMSD=2.072e-09\RMSF=2.453e-04\Dipole=0.,-0.750
+ 6715,0.\Quadrupole=0.5340487,-0.1555108,-0.3785379,0.,0.,0.\PG=C02V [C
+ 2(Br1Pt1Cl1),SGV(Br2),SGV'(Cl2)]\\@
+
+
+ HE THAT IS UNAWARE OF HIS IGNORANCE WILL BE MISLED BY HIS KNOWLEDGE.
+
+                                        -- WHATLEY
+ Job cpu time:       0 days  1 hours 42 minutes 31.2 seconds.
+ File lengths (MBytes):  RWF=     88 Int=      0 D2E=      0 Chk=      5 Scr=      1
+ Normal termination of Gaussian 09 at Fri Feb 25 03:32:41 2022.
